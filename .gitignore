@@ -9,7 +9,6 @@ __pycache__/
 docker-compose.override.yml
 
 # Environment files (may contain secrets)
-.env
 
 # Python virtual environments
 
@@ -19,7 +18,6 @@ venv/
 # ESP32 build cache (esp-idf-sys managed)
 
 .embuild/
-.env.local
 .env.*.local
 
 # Secret keys and credentials
@@ -28,3 +26,5 @@ venv/
 *.pem
 credentials.json
 .worktrees/
+config.bat
+node_modules
